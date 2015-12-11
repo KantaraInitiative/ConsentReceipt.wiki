@@ -20,7 +20,8 @@ Item 4: What is a Consent Receipt Video
 Video found at www.consentreceipt.org and link to video: -----
 
 Item 5: Make A Working Button Example of a Consent Receipt Button Code 
-http://web.mit.edu/law/OpenConsent/CRClient/
+Third party source code: https://github.com/StoreWell/Website/tree/gh-pages/CRClient
+Third party working example: http://web.mit.edu/law/OpenConsent/CRClient/
 
-
-Item 6: How to Setup Button https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-6:--How-to-Setup-Button
+Item 6: How to Setup Button 
+https://github.com/OpenConsent/ConsentReceipt/wiki/How-to-Setup-Button
