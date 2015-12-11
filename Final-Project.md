@@ -48,7 +48,7 @@ Find the slide desk: https://docs.google.com/presentation/d/1l_z5ADFCM4C-aGgyZ7w
 
 2.) How to Setup Button: https://github.com/OpenConsent/ConsentReceipt/wiki/How-to-Setup-Button
 
-3.) Third party working example: http://web.mit.edu/law/OpenConsent/CRClient/
+3.) Third party working example: http://web.mit.edu/law/OpenConsent
 
 # Item 6: How to Setup Button 
 https://github.com/OpenConsent/ConsentReceipt/wiki/How-to-Setup-Button
