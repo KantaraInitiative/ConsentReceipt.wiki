@@ -10,7 +10,7 @@ Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 - How to Install API: Card 1 (left)
 - How to Deploy Button: Card 2 (middle)
 - Consent Receipt Video: Card 3 (right)
-- Links to Kantara: https://kantarainitiative.org/confluence/display/infosharing/Home, https://github.com/KantaraInitiative/CISWG 
+- Links to Kantara API description: http://api.consentreceipt.org/doc/ and cached at https://kantarainitiative.org/confluence/display/infosharing/Home, https://github.com/KantaraInitiative/CISWG 
 - Historical artifacts: https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/HistoriclArtifacts-ConsentReceipt.org.pdf
 - Consent Receipt API: https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/HistoricalConsentReceiptGenerator.pdf  
 
