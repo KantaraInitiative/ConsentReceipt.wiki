@@ -29,7 +29,9 @@ Video found at www.consentreceipt.org and link to video: -----
 
 # Item 5: Make A Working Button Example of a Consent Receipt Button Code 
 1.) Client Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/CRClient
+
 2.) How to Setup Button: https://github.com/OpenConsent/ConsentReceipt/wiki/How-to-Setup-Button
+
 3.) Third party working example: http://web.mit.edu/law/OpenConsent/CRClient/
 
 # Item 6: How to Setup Button 
