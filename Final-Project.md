@@ -6,7 +6,7 @@ Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 
 - Blog: http://blog.consentreceipt.org/
 - Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
-- Google form: (how to [transfer ownership](https://github.com/OpenConsent/ConsentReceipt/issues/2))
+- Google form: (how to [transfer ownership](https://github.com/OpenConsent/ConsentReceipt/issues/2)https://docs.google.com/forms/d/1X7Hgz1YtsRDoA0uB_IlzN9rDGNsuFJGGlujGpkSHNbk/edit
 - How to Install API: Card 1 (left)
 - How to Deploy Button: Card 2 (middle)
 - Consent Receipt Video: Card 3 (right)
