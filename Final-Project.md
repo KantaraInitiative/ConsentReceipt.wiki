@@ -1,5 +1,7 @@
 # Item 1: Project Website
+
 URL: www.consentreceipt.org 
+
 Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 
 - Blog: http://blog.consentreceipt.org/
