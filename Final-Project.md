@@ -5,8 +5,9 @@
 - How to Install API: Card 1 (left)
 - How to Deploy Button: Card 2 (middle)
 - Consent Receipt Video: Card 3 (right)
+- Links to Kantara: https://kantarainitiative.org/confluence/display/infosharing/Home, https://github.com/KantaraInitiative/CISWG
 
-As an additional part of this project we added this RSS feed: https://github.com/OpenConsent/ConsentReceipt/commits/master.atom
+* As an additional part to this project we added an RSS feed: https://github.com/OpenConsent/ConsentReceipt/commits/master.atom
 
 URL: www.consentreceipt.org 
 Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
