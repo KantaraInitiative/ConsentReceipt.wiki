@@ -13,7 +13,7 @@ Deploy client and server side code base and web server into Heroku:
 
 <img width="637" alt="screen shot 2015-12-07 at 1 36 00 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636004/e03facae-9ce7-11e5-8411-84175571e6d0.png">
 
-5.) Add a file named called Procfile into mvcr directory with only one line within the file
+5.) Add a file called Procfile into mvcr directory with only one line within the file
 
 web: 	node server.js
  
