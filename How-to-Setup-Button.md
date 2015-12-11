@@ -17,7 +17,12 @@
 
 In the client app demo is edited to point to the currently running service on Heroku:
 
-For example we used this: HOST = "https://boiling-caverns-7193.herokuapp.com/api";
+For the example we used this: HOST = "https://boiling-caverns-7193.herokuapp.com/api";
+
+The formal "reference implementation" of ConsentReceipt host API code (as linked in the [main.js file](https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/CRClient/js/main.js)) can be found at: 
+ https://still-caverns-2170.herokuapp.com/
+
+**UPDATE LINE 3 WITH THE URL TO YOUR OWN HEROKU INSTANCE OF THE API OR FOR TESTING USE THE REFERENCE IMPLEMENTATION AT:  https://still-caverns-2170.herokuapp.com**
 
 <img width="586" alt="screen shot 2015-12-09 at 1 18 07 am" src="https://cloud.githubusercontent.com/assets/8837791/11678806/208c5a14-9e19-11e5-8d3a-471141ca91df.png">
 
