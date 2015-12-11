@@ -1,4 +1,7 @@
 # Item 1: Project Website
+URL: www.consentreceipt.org 
+Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
+
 - Blog: http://blog.consentreceipt.org/
 - Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
 - Google form:
@@ -13,9 +16,6 @@ Button:
 2. https://github.com/StoreWell/Website/tree/gh-pages/CRClient
 
 * As an additional part to this project we added an RSS feed: https://github.com/OpenConsent/ConsentReceipt/commits/master.atom
-
-URL: www.consentreceipt.org 
-Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 
 # Item 2: Set Up API on Project Heroku Server 
 
