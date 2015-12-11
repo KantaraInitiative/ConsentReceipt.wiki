@@ -31,7 +31,7 @@ Here are links to install, configure, deploy and test the API:
 
 2.) API Dev Guide: https://github.com/OpenConsent/ConsentReceipt/wiki/Guide-to-Install-Consent-Receipt-API
 
-3.) Working Example: https://boiling-caverns-7193.herokuapp.com
+3.) Working Examples: https://still-caverns-2170.herokuapp.com/ 
 
 # Item 3: Better Guide to Install API 
 
