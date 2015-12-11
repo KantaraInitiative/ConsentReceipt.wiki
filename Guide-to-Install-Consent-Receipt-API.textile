@@ -13,10 +13,12 @@ Deploy client and server side code base and web server into Heroku:
 
 <img width="637" alt="screen shot 2015-12-07 at 1 36 00 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636004/e03facae-9ce7-11e5-8411-84175571e6d0.png">
 
-5.) Add a file named called Profile into mvcr directory with the following line on the top
+5.) Add a file named called Procfile into mvcr directory with only one line within the file
 
 web: 	node server.js
  
+This file is needed for heroku to build/deploy a node.js application as part of their buildpack requirement.
+
 6.) commit your repository but they are still in local repo:
 
 <img width="540" alt="screen shot 2015-12-07 at 1 36 16 pm" src="https://cloud.githubusercontent.com/assets/8837791/11636007/e459e6ba-9ce7-11e5-8706-848ef0e607be.png">
