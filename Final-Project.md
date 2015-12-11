@@ -36,7 +36,7 @@ This can be found in the OpenConsent Repository: https://github.com/OpenConsent/
 
 # Item 4: What is a Consent Receipt Video 
 
-Video found at www.consentreceipt.org and link to video: -----
+Video found at www.consentreceipt.org and link to video: https://www.youtube.com/watch?v=QOz8Bet9V6w
 
 # Item 5: Make A Working Button Example of a Consent Receipt Button Code 
 
