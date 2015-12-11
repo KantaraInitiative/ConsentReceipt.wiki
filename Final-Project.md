@@ -1,7 +1,6 @@
 Item 1: Project Website
 - Blog: http://blog.consentreceipt.org/
 - Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
-
 - How to Install API: Card 1 (left)
 - How to Deploy Button: Card 2 (middle)
 - Consent Receipt Video: Card 3 (right)
