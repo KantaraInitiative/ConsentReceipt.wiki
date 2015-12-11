@@ -13,7 +13,7 @@
 
 <img width="739" alt="screen shot 2015-12-09 at 1 12 42 am" src="https://cloud.githubusercontent.com/assets/8837791/11678796/07166642-9e19-11e5-9fed-58b78eeee020.png">
 
-4.) At the top of main.js file change the HOST point to the Consent Server API service location provided (this is subject to Project Owner)
+4.) At the top of main.js file change the HOST point to the Consent Server API service location provided (this is subject to change)
 
 In the client app demo is edited to point to the currently running service on Heroku:
 
