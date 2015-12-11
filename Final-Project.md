@@ -10,6 +10,7 @@ Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 - Consent Receipt Video: Card 3 (right)
 - Links to Kantara: https://kantarainitiative.org/confluence/display/infosharing/Home, https://github.com/KantaraInitiative/CISWG (see bottom of site)
 - Historical artifacts: https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/HistoriclArtifacts-ConsentReceipt.org.pdf
+
 -Also for delivery we were supposed to have linked pages ported:
 Button: 
 1. http://web.mit.edu/law/OpenConsent/CRClient/
