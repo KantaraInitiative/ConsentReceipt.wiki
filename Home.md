@@ -1,6 +1,4 @@
-Welcome to the ConsentReceipt wiki!
-
-Learn more about:
+**Learn more in our wiki pages about:**
 
 The API: https://github.com/OpenConsent/ConsentReceipt/wiki/Guide-to-Install-Consent-Receipt-API
 
