@@ -1,6 +1,7 @@
 # Item 1: Project Website
 - Blog: http://blog.consentreceipt.org/
 - Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
+- Google form:
 - How to Install API: Card 1 (left)
 - How to Deploy Button: Card 2 (middle)
 - Consent Receipt Video: Card 3 (right)
@@ -30,3 +31,6 @@ Video found at www.consentreceipt.org and link to video: -----
 
 # Item 6: How to Setup Button 
 https://github.com/OpenConsent/ConsentReceipt/wiki/How-to-Setup-Button
+
+# Item 7: Odds and Ends
+Reminder there is an open Issue regarding a private key stemming from Kantara repo and now in the Consent Receipt code base. Please note. 
