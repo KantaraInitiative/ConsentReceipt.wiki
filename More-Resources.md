@@ -16,8 +16,8 @@ http://kantarainitiative.org/beta-signup/
 
 ## Example Externally Implemented Consent Receipt Clients 
 
-* Storewell: http://storewell.us/CRClient/ClientToCR.html
-* MIT: http://web.mit.edu/law/OpenConsent
+* Storewell, the on-demand massage booking company: http://storewell.us/CRClient/ClientToCR.html
+* MIT, Computational Law Research Site: http://web.mit.edu/law/OpenConsent
 
 ## Example Implementation of Consent Receipt Client In This Developer Repository
 
