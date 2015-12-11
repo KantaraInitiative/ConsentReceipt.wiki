@@ -1,5 +1,4 @@
 Item 1: Project Website
-a. nav bar
 - blog: http://blog.consentreceipt.org/
 - code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
 - more resources: need for Project Owner to specify which dev resources/other resources are desired for website
