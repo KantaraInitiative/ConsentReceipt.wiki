@@ -1,11 +1,24 @@
-Open Consent 
+## Open Consent 
 
-http://www.consentreceipt.org/ https://github.com/OpenConsent/orgsetup https://github.com/OpenConsent/openconsentgroup/
+http://www.consentreceipt.org/   
+https://github.com/OpenConsent/orgsetup   
+https://github.com/OpenConsent/openconsentgroup/   
 
-Open Notice 
+## Open Notice 
 
 http://www.opennotice.org
 
-Kantara Initiative 
+## Kantara Initiative 
 
-https://github.com/KantaraInitiative/CISWG/tree/master/ConsetReceipt https://kantarainitiative.org/signup/?selectedGroup=3 http://kantarainitiative.org/beta-signup/
+https://github.com/KantaraInitiative/CISWG/tree/master/ConsetReceipt  
+https://kantarainitiative.org/signup/?selectedGroup=3   
+http://kantarainitiative.org/beta-signup/   
+
+## Example Externally Implemented Consent Receipt Clients 
+
+* Storewell: http://storewell.us/CRClient/ClientToCR.html
+* MIT: http://web.mit.edu/law/OpenConsent
+
+## Example Implementation of Consent Receipt Client In This Developer Repository
+
+http://consentreceipt.org/CRClient/ClientToCR.html
