@@ -6,6 +6,10 @@
 - How to Deploy Button: Card 2 (middle)
 - Consent Receipt Video: Card 3 (right)
 - Links to Kantara: https://kantarainitiative.org/confluence/display/infosharing/Home, https://github.com/KantaraInitiative/CISWG
+Also for delivery we were supposed to have linked pages ported:
+Button: 
+1. http://web.mit.edu/law/OpenConsent/CRClient/
+2. https://github.com/StoreWell/Website/tree/gh-pages/CRClient
 
 * As an additional part to this project we added an RSS feed: https://github.com/OpenConsent/ConsentReceipt/commits/master.atom
 
