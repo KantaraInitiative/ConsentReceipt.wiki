@@ -9,8 +9,7 @@ Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 
 Item 2: Set Up API on Project Heroku Server 
 
-Here are links to install, configure, deploy and test the API.
- 
+Here are links to install, configure, deploy and test the API:
 API Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
 API Dev Guide: https://github.com/OpenConsent/ConsentReceipt/wiki/Guide-to-Install-Consent-Receipt-API
 Working Example: https://boiling-caverns-7193.herokuapp.com
