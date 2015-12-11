@@ -1,0 +1,26 @@
+Item 1: Project Website Complete
+
+URL: www.consentreceipt.org 
+Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
+
+Item 2: Set Up API on Project Heroku Server 
+
+Here are links to install, configure, deploy and test the API.
+ 
+API Code: https://github.com/OpenConsent/ConsentReceipt/tree/gh-pages/mvcr
+API Dev Guide: https://github.com/OpenConsent/ConsentReceipt/wiki/Guide-to-Install-Consent-Receipt-API
+Working Example: https://boiling-caverns-7193.herokuapp.com
+
+Item 3: Better Guide to Install API 
+
+This can be found in the OpenConsent Repository: https://github.com/OpenConsent/ConsentReceipt/wiki/Guide-to-Install-Consent-Receipt-API
+
+Item 4: What is a Consent Receipt Video 
+
+Video found at www.consentreceipt.org and link to video: -----
+
+Item 5: Make A Working Button Example of a Consent Receipt Button Code 
+http://web.mit.edu/law/OpenConsent/CRClient/
+
+
+Item 6: How to Setup Button https://github.com/MassachusettsLegalHackers/orgsetup/wiki/ITEM-6:--How-to-Setup-Button
