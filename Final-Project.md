@@ -12,7 +12,7 @@ Source code can be found here: https://github.com/OpenConsent/ConsentReceipt
 - Consent Receipt Video: Card 3 (right)
 - Links to Kantara: https://kantarainitiative.org/confluence/display/infosharing/Home, https://github.com/KantaraInitiative/CISWG 
 - Historical artifacts: https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/HistoriclArtifacts-ConsentReceipt.org.pdf
-- https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/HistoricalConsentReceiptGenerator.pdf and consent receipt API: www.consentreceipt.org/mvcr/api
+- Consent Receipt API: https://github.com/OpenConsent/ConsentReceipt/blob/gh-pages/HistoricalConsentReceiptGenerator.pdf  www.consentreceipt.org/mvcr/api
 
 Also for delivery we were supposed to have linked pages ported:
 Button: 
