@@ -1,15 +1,15 @@
 # Roadmap:
 
-* #1 Need to copy the footer from api.consentreceipt.org and past on api.consentreceipt.org
+* Need to copy the footer from api.consentreceipt.org and past on api.consentreceipt.org https://github.com/OpenConsent/ConsentReceipt/issues/1 
 
-* #4 change consentrecceipt.org to openconsent.org
+* change consentrecceipt.org to openconsent.org https://github.com/OpenConsent/ConsentReceipt/issues/4
 
-* #5 fork consentreceipt repo to kantara and point domain name consentreceipt.org to that repo
+* fork consentreceipt repo to kantara and point domain name consentreceipt.org to that repo https://github.com/OpenConsent/ConsentReceipt/issues/5
 
-* #6 Expected content for Kantara fork of ConsentReceipt.org GitHub developer page
+* Expected content for Kantara fork of ConsentReceipt.org GitHub developer page  https://github.com/OpenConsent/ConsentReceipt/issues/6
 
-* #7 ToDo Items Related to Kantara Wordpress Blog
+* ToDo Items Related to Kantara Wordpress Blog  https://github.com/OpenConsent/ConsentReceipt/issues/7
 
 # Items that remain to be understood:
 
-* #3 API Documentation.
+* API Documentation  https://github.com/OpenConsent/ConsentReceipt/issues/3
