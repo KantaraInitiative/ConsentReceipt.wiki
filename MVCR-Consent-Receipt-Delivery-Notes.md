@@ -1,15 +1,11 @@
 ******
 TO DO
-- Put this in GitHub on the wiki
-- add link to the original service order. 
-
+-  Setup CR & Button for .ORG (review Doc, update with new repo info)
 - About Page
-- Link Back From Blog
 - Pictures for Blog
 - RSS Feed From Blog
-- Required Fields Post
-- Setup CR & Button for .ORG (review Doc, update with new repo info)
-- Issue about moving guides to KI CISWG/CR Repo - should this be wiki?
+-  Make A Post/Guide to the Required Fields
+- Issue about moving guides to KI CISWG/CR Repo - should this be done or will it create IPR issues?  
 - check footers 
 
 ******
