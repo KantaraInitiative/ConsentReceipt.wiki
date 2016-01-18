@@ -1,6 +1,6 @@
 Note: (The key.jwks file can be generated at https://mkjwk.org/ - it's just a plain rsa key, copy the results of the "keypair" box into a file. N)
 
-1.) Go to https://github.com/OpenConsent/ConsentReceipt and Download Zip to get a copy of CRClient foder 
+1.) Go to https://github.com/KantaraIniative/ConsentReceipt and Download Zip to get a copy of CRClient foder 
 
 
 <img width="1089" alt="screen shot 2015-12-09 at 12 35 58 am" src="https://cloud.githubusercontent.com/assets/8837791/11678780/e6cfe5ca-9e18-11e5-9114-e35d6a4ecd66.png">
