@@ -1,4 +1,4 @@
-Note: (The key.jwks file can be generated at https://mkjwk.org/ - it's just a plain rsa key, copy the results of the "keypair" box into a file. N)
+Note: (The key.jwk file can be generated at https://mkjwk.org/ - it's just a plain rsa key, copy the results of the "keypair" box into the "key.jwk" file in the . Currently only the RS256 algorithm is supported. As an alternative to using the key.jwk file you can store the "keypair" in a config variable/environment variable instead. Make sure to name the config var "KEYJWK".)
 
 1.) Go to https://github.com/KantaraIniative/ConsentReceipt and Download Zip to get a copy of CRClient foder 
 
